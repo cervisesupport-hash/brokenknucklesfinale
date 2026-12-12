@@ -2,322 +2,171 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#030303">
 
-<title>YOU HAVE BEEN HACKED LOLZ</title>
+  <title>YOU HAVE BEEN HACKED LOLZ</title>
 
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&display=swap');
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    background: #030303;
-    color: #ff2020;
-    font-family: 'Share Tech Mono', monospace;
-    min-height: 100vh;
-    overflow-x: hidden;
-}
-
-/* BACKGROUND EFFECT */
-
-body::before {
-    content: "";
-    position: fixed;
-    inset: 0;
-    pointer-events: none;
-    z-index: 10;
-    opacity: 0.12;
-    background: repeating-linear-gradient(
-        transparent 0px,
-        rgba(255,255,255,0.08) 1px,
-        transparent 2px,
-        transparent 4px
-    );
-}
-
-/* HEADER */
-
-header {
-    padding: 25px;
-    text-align: center;
-    border-bottom: 1px solid #ff2020;
-    background: #080000;
-}
-
-.logo {
-    font-family: 'Orbitron', sans-serif;
-    letter-spacing: 5px;
-    font-size: 18px;
-    color: #ff2020;
-    text-shadow: 0 0 15px red;
-}
-
-/* MAIN */
-
-.hero {
-    min-height: 85vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    padding: 40px 20px;
-    position: relative;
-}
-
-.warning {
-    color: #fff;
-    border: 1px solid red;
-    padding: 10px 25px;
-    margin-bottom: 25px;
-    letter-spacing: 5px;
-    font-size: 13px;
-    animation: blink 1.5s infinite;
-}
-
-h1 {
-    font-family: 'Orbitron', sans-serif;
-    font-weight: 900;
-    font-size: clamp(35px, 8vw, 85px);
-    color: #ff1717;
-    text-shadow:
-        0 0 10px red,
-        0 0 30px red,
-        0 0 60px darkred;
-    letter-spacing: 5px;
-    animation: glitch 3s infinite;
-}
-
-.subtitle {
-    color: #fff;
-    font-size: 17px;
-    margin: 20px 0;
-    letter-spacing: 3px;
-}
-
-.hacker-image {
-    width: min(500px, 90%);
-    max-height: 400px;
-    object-fit: cover;
-    margin: 25px 0;
-    border: 1px solid #ff2020;
-    box-shadow: 0 0 35px rgba(255,0,0,.45);
-    filter: contrast(1.1);
-}
-
-.green {
-    color: #00ff66;
-    text-shadow: 0 0 12px #00ff66;
-}
-
-/* TERMINAL */
-
-.terminal {
-    width: min(650px, 95%);
-    background: #050505;
-    border: 1px solid #00ff66;
-    padding: 25px;
-    margin: 30px auto;
-    text-align: left;
-    box-shadow: 0 0 20px rgba(0,255,100,.12);
-}
-
-.terminal-title {
-    color: #00ff66;
-    border-bottom: 1px solid #174c27;
-    padding-bottom: 12px;
-    margin-bottom: 15px;
-}
-
-.terminal p {
-    margin: 12px 0;
-    color: #00ff66;
-    font-size: 14px;
-}
-
-.red {
-    color: #ff2020 !important;
-}
-
-/* CONTENT */
-
-.content {
-    max-width: 800px;
-    margin: 40px auto;
-    padding: 25px;
-    text-align: center;
-}
-
-.content h2 {
-    font-family: 'Orbitron', sans-serif;
-    color: red;
-    margin-bottom: 20px;
-    font-size: 25px;
-}
-
-.placeholder {
-    color: #00ff66;
-    font-size: 18px;
-    letter-spacing: 4px;
-    margin: 20px;
-    padding: 20px;
-    border: 1px dashed #174c27;
-}
-
-/* BUTTON */
-
-button {
-    background: transparent;
-    color: red;
-    border: 1px solid red;
-    padding: 15px 35px;
-    font-family: 'Share Tech Mono', monospace;
-    font-size: 16px;
-    cursor: pointer;
-    letter-spacing: 3px;
-    margin-top: 20px;
-    transition: .3s;
-}
-
-button:hover {
-    background: red;
-    color: black;
-    box-shadow: 0 0 25px red;
-}
-
-/* FOOTER */
-
-footer {
-    text-align: center;
-    padding: 30px;
-    border-top: 1px solid #333;
-    color: #555;
-    font-size: 12px;
-    letter-spacing: 3px;
-}
-
-/* ANIMATIONS */
-
-@keyframes blink {
-    0%, 100% { opacity: 1; }
-    50% { opacity: .3; }
-}
-
-@keyframes glitch {
-    0%, 90%, 100% { transform: translate(0); }
-    92% { transform: translate(-3px, 2px); }
-    94% { transform: translate(3px, -2px); }
-    96% { transform: translate(-2px, 1px); }
-}
-
-@media(max-width:600px) {
-    h1 { letter-spacing: 2px; }
-    .terminal { padding: 15px; }
-}
-</style>
+  <link rel="stylesheet" href="prank.css">
+  <script src="prank.js" defer></script>
 </head>
 
 <body>
 
-<header>
-    <div class="logo">phqiue thsi pousse as repair  // phoque miek and phoque autor repauir</div>
-</header>
-
-<section class="hero">
-
-    <div class="warning">
-        !!! SYSTEM COMPROMISED !!!
+  <header>
+    <div class="logo">
+      phqiue thsi pousse as repair shop // phoque miek pousse negus
     </div>
+  </header>
 
-    <h1>YOU HAVE<br>BEEN HACKED</h1>
+  <main>
+    <section class="hero">
 
-    <p class="subtitle">
-        YOUR WEBSITE IS NO LONGER YOURS.
-    </p>
+      <div class="warning">
+        !!! SYSTEM COMPROMISED !!!
+      </div>
 
-    <img
+      <h1>YOU HAVE<br>BEEN HACKED</h1>
+
+      <p class="subtitle">
+        YOUR WEBSITE IS gone poiusee negus.
+      </p>
+
+      <img
         src="assets/hacker-hero.jpg"
         class="hacker-image"
         alt="Hacker wearing an anonymous mask"
-    >
+      >
 
-    <p class="green">
+      <p class="green">
         [ ACCESS GRANTED ]
-    </p>
+      </p>
 
-    <div class="terminal">
-
+      <div class="terminal">
         <div class="terminal-title">
-            ROOT@XXXXXXXX:~#
+          ROOT@XXXXXXXX:~#
         </div>
 
-        <p>> Initializing connection...</p>
-        <p>> Website: hacked webstie auto repair</p>
-        <p>> System status: <span class="red">COMPROMISED</span></p>
-        <p>> User permissions: stole taht shi</p>
-        <p>> Security status: <span class="red">ayo u hacked we nmopt fix it</span></p>
-        <p>> Connection established.</p>
-        <p>> hacked boiiiii</p>
-        <p class="green">> SESSION ACTIVE_</p>
+        <p>&gt; Initializing connection...</p>
+        <p>&gt; Website: hacked website auto repair</p>
+        <p>&gt; System status: <span class="red">COMPROMISED</span></p>
+        <p>&gt; User permissions: sotel taht shi</p>
+        <p>&gt; Security status: <span class="red">pousee shi gone pousee</span></p>
+        <p>&gt; Connection established pousese.</p>
+        <p>&gt; SYSTEM ACCESS GRANTED poussee as hacking into gold bar as we speak piousse</p>
+        <p class="green">&gt; SESSION ACTIVE_</p>
+      </div>
 
-    </div>
-
-    <button onclick="document.getElementById('message').scrollIntoView({behavior:'smooth'})">
+      <button id="enterPrank" class="enter-button">
         ENTER SYSTEM
-    </button>
+      </button>
 
-</section>
+    </section>
 
-<section class="content" id="message">
+    <section class="content" id="message">
 
-    <h2>ayo didy</h2>
+      <h2>AYO DIDY suss i be liike boiuiiiiii ayo chilll</h2>
 
-    <div class="placeholder">
-        hello world pousse as negus
-    </div>
+      <div class="placeholder">
+        HELLO WORLD pousse as negus
+      </div>
 
-    <div class="placeholder">
-        pousse u hacked
-    </div>
+      <div class="placeholder">
+        POUSSE U HACKED
+      </div>
 
-    <div class="placeholder">
-        hacked you pousse
-    </div>
+      <div class="placeholder">
+        HACKED YOU POUSSE
+      </div>
 
-    <h2>MESSAGE FROM THE UNKNOWN</h2>
+      <h2>MESSAGE FROM THE UNKNOWN</h2>
 
-    <p class="green">
+      <p class="green">
         phoque u pousse
-    </p>
+      </p>
 
-    <p class="green">
+      <p class="green">
         hacked from hackers of 9
-    </p>
+      </p>
 
-    <div class="terminal">
-        <p>> IDENTITY: hacekd from thw bay area</p>
-        <p>> LOCATION: bay area</p>
-        <p>> STATUS: hacked lolz</p>
-        <p>> MESSAGE: u a pousse phoque u</p>
+      <div class="terminal">
+        <p>&gt; IDENTITY: HACKERS of the bay aeraws</p>
+        <p>&gt; LOCATION: THE BAY AREA</p>
+        <p>&gt; STATUS: HACKED LOLZ</p>
+        <p>&gt; MESSAGE: U A POUSSE phoque u</p>
+      </div>
+
+    </section>
+  </main>
+
+  <footer>
+    SECURITY COMPROMISED // HACKERS of 9
+    <br><br>
+    © 2027 form the future pousee
+  </footer>
+
+  <!-- PRANK EXPERIENCE -->
+
+  <div id="prankScreen" class="prank-screen" hidden>
+
+    <div class="screen-glitch"></div>
+
+    <div class="prank-header">
+      <span class="prank-brand">
+        <span class="status-dot"></span>
+        SECURITY CENTER
+      </span>
+
+      <span id="threatCounter">
+        THREATS DETECTED: 2438509238475
+      </span>
+
+      <button
+        id="exitPrank"
+        class="exit-button"
+        type="button"
+        aria-label="Exit prank and return to website"
+      >
+        EXIT PRANK ✕
+      </button>
     </div>
 
-    <p style="color:#555;font-size:12px;margin-top:30px;">
-        btich pousse u hacked nun u kan do bout it.
-    </p>
+    <div id="alertContainer" class="alert-container"></div>
 
-</section>
+    <div class="prank-status">
+      <span>SECURITY STATUS: CRITICAL pousese</span>
+      <span id="stageLabel">SCANNING... area fro pousee as negus</span>
+    </div>
 
-<footer>
-   secitru comporsoizsedx//  hjackeras // we are
-    <br><br>
-    © 2027 cuz we from afuture
-</footer>
+    <div class="fake-taskbar">
+
+      <div class="taskbar-start">
+        <span class="windows-icon">⊞</span>
+        <span class="taskbar-label">Start</span>
+      </div>
+
+      <div class="taskbar-apps">
+        <span>▣</span>
+        <span>▤</span>
+        <span>◈</span>
+        <span>⚙</span>
+      </div>
+
+      <div class="taskbar-tray">
+        <span>▲</span>
+        <span>◉</span>
+        <span>WIFI</span>
+        <span id="taskbarClock">12:00 PM</span>
+      </div>
+
+    </div>
+
+  </div>
 
 </body>
 </html>
